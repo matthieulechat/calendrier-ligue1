@@ -995,8 +995,8 @@
     "domicile": "brest",
     "exterieur": "parisfc",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 1,
+      "exterieur": 0
     }
   },
   {
@@ -1005,8 +1005,8 @@
     "domicile": "angers",
     "exterieur": "lens",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 2,
+      "exterieur": 5
     }
   },
   {
@@ -1015,8 +1015,8 @@
     "domicile": "lemans",
     "exterieur": "lille",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 2,
+      "exterieur": 1
     }
   },
   {
@@ -1025,8 +1025,8 @@
     "domicile": "nice",
     "exterieur": "troyes",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 4,
+      "exterieur": 1
     }
   },
   {
@@ -1035,8 +1035,8 @@
     "domicile": "lehavre",
     "exterieur": "strasbourg",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 1,
+      "exterieur": 3
     }
   },
   {
@@ -1045,8 +1045,8 @@
     "domicile": "psg",
     "exterieur": "lorient",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 2,
+      "exterieur": 0
     }
   },
   {
@@ -1055,8 +1055,8 @@
     "domicile": "auxerre",
     "exterieur": "marseille",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 0,
+      "exterieur": 2
     }
   },
   {
@@ -1065,8 +1065,8 @@
     "domicile": "toulouse",
     "exterieur": "rennes",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 3,
+      "exterieur": 2
     }
   },
   {
@@ -1075,8 +1075,8 @@
     "domicile": "lyon",
     "exterieur": "monaco",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 1,
+      "exterieur": 3
     }
   },
   {
@@ -1302,16 +1302,6 @@
   {
     "journee": 15,
     "date": "2027-01-02",
-    "domicile": "parisfc",
-    "exterieur": "lehavre",
-    "score": {
-      "domicile": null,
-      "exterieur": null
-    }
-  },
-  {
-    "journee": 15,
-    "date": "2027-01-02",
     "domicile": "lorient",
     "exterieur": "auxerre",
     "score": {
@@ -1324,6 +1314,16 @@
     "date": "2027-01-03",
     "domicile": "lemans",
     "exterieur": "lyon",
+    "score": {
+      "domicile": null,
+      "exterieur": null
+    }
+  },
+  {
+    "journee": 15,
+    "date": "2027-01-03",
+    "domicile": "parisfc",
+    "exterieur": "lehavre",
     "score": {
       "domicile": null,
       "exterieur": null
