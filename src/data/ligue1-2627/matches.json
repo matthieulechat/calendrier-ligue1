@@ -1175,8 +1175,8 @@
     "domicile": "auxerre",
     "exterieur": "toulouse",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 1,
+      "exterieur": 1
     }
   },
   {
@@ -1185,8 +1185,8 @@
     "domicile": "psg",
     "exterieur": "parisfc",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 2,
+      "exterieur": 0
     }
   },
   {
@@ -1195,8 +1195,8 @@
     "domicile": "nice",
     "exterieur": "lens",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 1,
+      "exterieur": 2
     }
   },
   {
@@ -1205,8 +1205,8 @@
     "domicile": "angers",
     "exterieur": "strasbourg",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 1,
+      "exterieur": 0
     }
   },
   {
@@ -1215,8 +1215,8 @@
     "domicile": "brest",
     "exterieur": "troyes",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 0,
+      "exterieur": 1
     }
   },
   {
@@ -1225,8 +1225,8 @@
     "domicile": "lehavre",
     "exterieur": "lemans",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 2,
+      "exterieur": 0
     }
   },
   {
@@ -1235,8 +1235,8 @@
     "domicile": "lorient",
     "exterieur": "lille",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 2,
+      "exterieur": 0
     }
   },
   {
@@ -1245,8 +1245,8 @@
     "domicile": "rennes",
     "exterieur": "monaco",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 4,
+      "exterieur": 2
     }
   },
   {
@@ -1255,8 +1255,8 @@
     "domicile": "lyon",
     "exterieur": "marseille",
     "score": {
-      "domicile": null,
-      "exterieur": null
+      "domicile": 1,
+      "exterieur": 2
     }
   },
   {
